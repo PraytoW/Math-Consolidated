@@ -1,0 +1,173 @@
+{
+  "generatedAt": "2026-04-18T04:01:29.414Z",
+  "count": 12,
+  "missing": 16,
+  "items": [
+    {
+      "id": "person-apollonius",
+      "title": "Apollonius",
+      "pageTitle": "Apollonius of Tyana",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3f/Philosopher%2C_probably_Apollonius_of_Tyana%2C_marble%2C_ca_200_AD%2C_from_Gortys%2C_AMH%2C_145418.jpg/1280px-Philosopher%2C_probably_Apollonius_of_Tyana%2C_marble%2C_ca_200_AD%2C_from_Gortys%2C_AMH%2C_145418.jpg",
+      "localPath": "images/mathematicians/person-apollonius.png"
+    },
+    {
+      "id": "person-goldbach",
+      "title": "Christian Goldbach",
+      "pageTitle": "Christian Goldbach",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Letter_Goldbach-Euler_signature.svg/1280px-Letter_Goldbach-Euler_signature.svg.png",
+      "localPath": "images/mathematicians/person-goldbach.png"
+    },
+    {
+      "id": "person-lagrange",
+      "title": "Joseph Louis Lagrange",
+      "pageTitle": "Joseph-Louis Lagrange",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Lagrange_crop.jpg",
+      "localPath": "images/mathematicians/person-lagrange.png"
+    },
+    {
+      "id": "person-bolzano",
+      "title": "Bernard Bolzano",
+      "pageTitle": "Bernard Bolzano",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Bernard_Bolzano.jpg",
+      "localPath": "images/mathematicians/person-bolzano.png"
+    },
+    {
+      "id": "person-mobius",
+      "title": "August Ferdinand Möbius",
+      "pageTitle": "August Ferdinand Möbius",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/August_Ferdinand_M%C3%B6bius.jpg",
+      "localPath": "images/mathematicians/person-mobius.png"
+    },
+    {
+      "id": "person-bolyai",
+      "title": "János Bolyai",
+      "pageTitle": "János Bolyai",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Bolyai_J%C3%A1nos_%28M%C3%A1rkos_Ferenc_festm%C3%A9nye%29.jpg",
+      "localPath": "images/mathematicians/person-bolyai.png"
+    },
+    {
+      "id": "person-jacobi",
+      "title": "Carl Gustav Jacob Jacobi",
+      "pageTitle": "Carl Gustav Jacob Jacobi",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Carl_Jacobi.jpg",
+      "localPath": "images/mathematicians/person-jacobi.png"
+    },
+    {
+      "id": "person-lie",
+      "title": "Sophus Lie",
+      "pageTitle": "Sophus Lie",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Portrett_av_Sophus_Lie.jpg",
+      "localPath": "images/mathematicians/person-lie.png"
+    },
+    {
+      "id": "person-cantor",
+      "title": "Georg Cantor",
+      "pageTitle": "Georg Cantor",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Georg_Cantor_%28Portr%C3%A4t%29.jpg",
+      "localPath": "images/mathematicians/person-cantor.png"
+    },
+    {
+      "id": "person-clifford",
+      "title": "William Kingdon Clifford",
+      "pageTitle": "William Kingdon Clifford",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Clifford_William_Kingdon_%28cropped_portrait%29.jpg",
+      "localPath": "images/mathematicians/person-clifford.png"
+    },
+    {
+      "id": "person-frobenius",
+      "title": "Ferdinand Georg Frobenius",
+      "pageTitle": "Ferdinand Georg Frobenius",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/GeorgFrobenius_%28cropped%29.jpg",
+      "localPath": "images/mathematicians/person-frobenius.png"
+    },
+    {
+      "id": "person-robinson",
+      "title": "Abraham Robinson",
+      "pageTitle": "Abraham Robinson",
+      "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Robinson_abraham_1970.jpg",
+      "localPath": "images/mathematicians/person-robinson.png"
+    }
+  ],
+  "failures": [
+    {
+      "id": "person-viete",
+      "title": "François Viète",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/2/2a/Francois_Viete.jpg"
+    },
+    {
+      "id": "person-bernoullis",
+      "title": "The Bernoullis",
+      "reason": "No Wikipedia page image found"
+    },
+    {
+      "id": "person-waring",
+      "title": "Edward Waring",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/5/57/Edwardwaring.jpg"
+    },
+    {
+      "id": "person-green",
+      "title": "George Green",
+      "reason": "No Wikipedia page image found"
+    },
+    {
+      "id": "person-weierstrass",
+      "title": "Karl Weierstrass",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/f/f1/Karl_Weierstrass.jpg"
+    },
+    {
+      "id": "person-cayley",
+      "title": "Arthur Cayley",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/a/a9/Arthur_Cayley.jpg"
+    },
+    {
+      "id": "person-mathieu",
+      "title": "Émile Léonard Mathieu",
+      "reason": "No Wikipedia page image found"
+    },
+    {
+      "id": "person-klein",
+      "title": "Felix Klein",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/4/4e/Felix_Klein%2C_ante_1897_-_Accademia_delle_Scienze_di_Torino_0078_B.jpg"
+    },
+    {
+      "id": "person-burnside",
+      "title": "William Burnside",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/8/8c/Burnside_2.jpeg"
+    },
+    {
+      "id": "person-hadamard",
+      "title": "Jacques Hadamard",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/a/ae/Hadamard2_cropped.jpg"
+    },
+    {
+      "id": "person-cartan",
+      "title": "Élie Joseph Cartan",
+      "reason": "No Wikipedia page image found"
+    },
+    {
+      "id": "person-noether",
+      "title": "Emmy Noether",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/b/b5/Emmy_Noether_%283x4_cropped%29.jpg"
+    },
+    {
+      "id": "person-skolem",
+      "title": "Thoralf Skolem",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/3/3e/ThoralfSkolem-OB.F06426c.jpg"
+    },
+    {
+      "id": "person-church",
+      "title": "Alonzo Church",
+      "reason": "No Wikipedia page image found"
+    },
+    {
+      "id": "person-hodge",
+      "title": "W. V. D. Hodge",
+      "reason": "Request failed (429) for https://upload.wikimedia.org/wikipedia/commons/5/51/William_Vallance_Douglas_Hodge_%28DPJ_-_b01dbz97ze%29.jpg"
+    },
+    {
+      "id": "person-bourbaki",
+      "title": "Nicolas Bourbaki",
+      "reason": "No Wikipedia page image found"
+    }
+  ]
+}

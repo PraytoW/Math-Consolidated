@@ -1,0 +1,8 @@
+{
+  "/concepts/page": "app/concepts/page.js",
+  "/mathematicians/page": "app/mathematicians/page.js",
+  "/objects/page": "app/objects/page.js",
+  "/logical-view/page": "app/logical-view/page.js",
+  "/timeline/page": "app/timeline/page.js",
+  "/theorems/page": "app/theorems/page.js"
+}
